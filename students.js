@@ -78,6 +78,7 @@ ST = [
     {name: "サクラコ（アイドル）", link: "https://lh3.googleusercontent.com/d/1LtlHfp3v_AI2i6keQEI2C8s6WeBiYmg9"},
     {name: "サツキ（水着）", link: "https://lh3.googleusercontent.com/d/1I3H6YEoyE6Bj4ckKINmNIQfrMwnUSW4_"},
     {name: "シグレ", link: "https://lh3.googleusercontent.com/d/1X0GlLC5fF0aqIIN6O6IZ0Jr58vSEwkPA"},
+    {name: "シミコ（マジカル）", link: "https://lh3.googleusercontent.com/d/1WXtp40X6CN-IXn5xr78x0P8PrI53MxyG"},
     {name: "シュエリン（水着）", link: "https://lh3.googleusercontent.com/d/17gZ3hQ1Wxg5fInqbWxOXSAkaYXUOiDX8"},
     {name: "ジュリ（アルバイト）", link: "https://lh3.googleusercontent.com/d/1IhOwdsiwXANvt9s1ApHPIAMVuDlHTVuE"},
     {name: "シュン", link: "https://lh3.googleusercontent.com/d/1oRR7nquMS8_FjZXktZE2Dv3b_WkW5WXy"},
